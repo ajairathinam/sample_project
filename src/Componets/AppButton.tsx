@@ -43,7 +43,7 @@ const styles = StyleSheet.create({
     borderRadius: 8,
     alignItems: 'center',
     justifyContent: 'center',
-    alignSelf: 'center', // 🔥 ensures center if parent not centered
+    alignSelf: 'center', 
   },
   buttonText: {
     color: '#FFFFFF',
